@@ -1,0 +1,1 @@
+Basic Angular web application for calculate Basal Metabolic Rate (BMR) and show average statistics of inputed data.
